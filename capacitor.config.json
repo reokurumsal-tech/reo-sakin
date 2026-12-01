@@ -2,7 +2,7 @@
   "appId": "com.reotesis.sakin",
   "appName": "Reo E-Portal",
   "webDir": "www",
-  "backgroundColor": "#0b3b60",
+  "backgroundColor": "#0a2f52",
   "server": {
     "allowNavigation": [
       "reo-portal.com",
@@ -17,11 +17,11 @@
   },
   "ios": {
     "contentInset": "never",
-    "backgroundColor": "#0b3b60",
+    "backgroundColor": "#0a2f52",
     "limitsNavigationsToAppBoundDomains": false
   },
   "android": {
-    "backgroundColor": "#0b3b60"
+    "backgroundColor": "#0a2f52"
   },
   "plugins": {
     "SplashScreen": {

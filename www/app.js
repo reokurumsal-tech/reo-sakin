@@ -217,7 +217,7 @@
   document.getElementById('cikE').addEventListener('click', function () { cikKapat(); if (APPP && APPP.exitApp) APPP.exitApp(); else if (APPP) APPP.minimizeApp(); });
 
   /* ---- Yerel ayarlar ---- */
-  if (SB) { SB.setStyle({ style: 'DARK' }).catch(function () {}); if (PLATFORM === 'android') SB.setBackgroundColor({ color: '#0b3b60' }).catch(function () {}); }
+  if (SB) { SB.setStyle({ style: 'DARK' }).catch(function () {}); if (PLATFORM === 'android') SB.setBackgroundColor({ color: '#0a2f52' }).catch(function () {}); }
   if (APPP) {
     APPP.addListener('backButton', function () {
       if (turAcikMi()) { if (turI > 0) { turI--; turGoster(); } else turBitir(); return; }
